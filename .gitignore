@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+venv/
+.venv/
+.env
+node_modules/
+# generated digital-twin export (~100MB, regenerate via src/export_digital_twin_data.py)
+results/digital_twin_data.json
+.vercel
