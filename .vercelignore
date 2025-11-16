@@ -1,0 +1,8 @@
+data
+src
+docs
+*.py
+*.ipynb
+requirements.txt
+results/digital_twin_data.json
+*.md
