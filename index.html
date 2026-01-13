@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>5G Fronthaul Network Optimizer</title>
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: radial-gradient(1200px 600px at 20% -10%, rgba(99,102,241,0.18), transparent 60%),
+                  radial-gradient(1000px 500px at 100% 0%, rgba(236,72,153,0.14), transparent 55%), #0a0e1a;
+      color: #e5e7eb; display: flex; align-items: center; justify-content: center; padding: 40px 20px;
+    }
+    .wrap { max-width: 960px; width: 100%; }
+    .badge { display: inline-flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 600;
+      color: #fbbf24; background: rgba(251,191,36,0.1); border: 1px solid rgba(251,191,36,0.3);
+      padding: 6px 12px; border-radius: 999px; margin-bottom: 22px; }
+    .dot { width: 7px; height: 7px; border-radius: 50%; background: #fbbf24; }
+    h1 { font-size: clamp(28px, 5vw, 46px); margin: 0 0 10px; line-height: 1.1;
+      background: linear-gradient(135deg, #a5b4fc, #f0abfc); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    p.lead { color: #9ca3af; font-size: 17px; max-width: 680px; margin: 0 0 34px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+    a.card { display: block; text-decoration: none; color: inherit; padding: 22px;
+      background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 16px;
+      transition: transform .15s ease, border-color .15s ease, background .15s ease; }
+    a.card:hover { transform: translateY(-3px); border-color: rgba(99,102,241,0.5); background: rgba(99,102,241,0.08); }
+    a.card h3 { margin: 0 0 6px; font-size: 18px; }
+    a.card span { color: #9ca3af; font-size: 14px; }
+    .ico { font-size: 26px; margin-bottom: 12px; }
+    footer { margin-top: 34px; color: #6b7280; font-size: 13px; }
+    footer a { color: #818cf8; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>5G Fronthaul Network Optimizer</h1>
+    <p class="lead">Topology discovery, microburst analysis, and capacity optimization for shared 5G fronthaul links —
+      visualized as an interactive operator dashboard and a real-time digital twin.</p>
+    <div class="grid">
+      <a class="card" href="dashboard.html">
+        <div class="ico">📊</div>
+        <h3>Operator Dashboard</h3>
+        <span>AI-explained analysis across topology, capacity, and robustness.</span>
+      </a>
+      <a class="card" href="digital_twin.html">
+        <div class="ico">🛰️</div>
+        <h3>Digital Twin</h3>
+        <span>Live-style telemetry, buffer simulation, and per-link decisions.</span>
+      </a>
+      <a class="card" href="topology_3d.html">
+        <div class="ico">🌐</div>
+        <h3>3D Topology</h3>
+        <span>Three.js view of cells mapped to shared fronthaul links.</span>
+      </a>
+      <a class="card" href="test_simulator.html">
+        <div class="ico">⚙️</div>
+        <h3>Traffic Simulator</h3>
+        <span>Interactive shaping/buffer experiment sandbox.</span>
+      </a>
+    </div>
+    <footer>Built by Purna Sainath Reddy V · <a href="https://github.com/purna-reddy6/RANForge">Source on GitHub</a></footer>
+  </div>
+</body>
+</html>
